@@ -1,0 +1,196 @@
+{
+  "pairwise_tests": [
+    {
+      "comparison": "SoftPrompt - Base",
+      "delta_pp": -6.0,
+      "ci_95_low_pp": -15.0,
+      "ci_95_high_pp": 3.0,
+      "both_correct": 21,
+      "only_second": 7,
+      "only_first": 13,
+      "both_incorrect": 59,
+      "discordant": 20,
+      "mcnemar_exact_p": 0.26317596435546875,
+      "mcnemar_holm_p": 0.7895278930664062
+    },
+    {
+      "comparison": "LoRA - Base",
+      "delta_pp": 2.0,
+      "ci_95_low_pp": -8.0,
+      "ci_95_high_pp": 12.0,
+      "both_correct": 22,
+      "only_second": 14,
+      "only_first": 12,
+      "both_incorrect": 52,
+      "discordant": 26,
+      "mcnemar_exact_p": 0.8450189828872681,
+      "mcnemar_holm_p": 1.0
+    },
+    {
+      "comparison": "FullFT - Base",
+      "delta_pp": -10.0,
+      "ci_95_low_pp": -19.0,
+      "ci_95_high_pp": -1.0,
+      "both_correct": 17,
+      "only_second": 7,
+      "only_first": 17,
+      "both_incorrect": 59,
+      "discordant": 24,
+      "mcnemar_exact_p": 0.06391465663909912,
+      "mcnemar_holm_p": 0.3195732831954956
+    },
+    {
+      "comparison": "LoRA - SoftPrompt",
+      "delta_pp": 8.0,
+      "ci_95_low_pp": -1.0,
+      "ci_95_high_pp": 17.0,
+      "both_correct": 21,
+      "only_second": 15,
+      "only_first": 7,
+      "both_incorrect": 57,
+      "discordant": 22,
+      "mcnemar_exact_p": 0.13380050659179688,
+      "mcnemar_holm_p": 0.5352020263671875
+    },
+    {
+      "comparison": "SoftPrompt - FullFT",
+      "delta_pp": 4.0,
+      "ci_95_low_pp": -5.0,
+      "ci_95_high_pp": 13.0,
+      "both_correct": 15,
+      "only_second": 13,
+      "only_first": 9,
+      "both_incorrect": 63,
+      "discordant": 22,
+      "mcnemar_exact_p": 0.5234670639038086,
+      "mcnemar_holm_p": 1.0
+    },
+    {
+      "comparison": "LoRA - FullFT",
+      "delta_pp": 12.0,
+      "ci_95_low_pp": 4.0,
+      "ci_95_high_pp": 21.0,
+      "both_correct": 20,
+      "only_second": 16,
+      "only_first": 4,
+      "both_incorrect": 60,
+      "discordant": 20,
+      "mcnemar_exact_p": 0.01181793212890625,
+      "mcnemar_holm_p": 0.0709075927734375
+    }
+  ],
+  "complexity_slices": [
+    {
+      "Complexity": "1-2 steps",
+      "Count": 24,
+      "Base": 54.2,
+      "SoftPrompt": 58.3,
+      "LoRA": 58.3,
+      "FullFT": 41.7
+    },
+    {
+      "Complexity": "3-4 steps",
+      "Count": 55,
+      "Base": 34.5,
+      "SoftPrompt": 20.0,
+      "LoRA": 30.9,
+      "FullFT": 25.5
+    },
+    {
+      "Complexity": "5-6 steps",
+      "Count": 19,
+      "Base": 10.5,
+      "SoftPrompt": 10.5,
+      "LoRA": 26.3,
+      "FullFT": 0.0
+    },
+    {
+      "Complexity": "7+ steps",
+      "Count": 2,
+      "Base": 0.0,
+      "SoftPrompt": 50.0,
+      "LoRA": 0.0,
+      "FullFT": 0.0
+    }
+  ],
+  "length_quartiles": [
+    {
+      "Quartile": "Q1 (Shortest)",
+      "Count": 25,
+      "Base": 48.0,
+      "SoftPrompt": 40.0,
+      "LoRA": 56.0,
+      "FullFT": 44.0
+    },
+    {
+      "Quartile": "Q2",
+      "Count": 25,
+      "Base": 44.0,
+      "SoftPrompt": 40.0,
+      "LoRA": 36.0,
+      "FullFT": 28.0
+    },
+    {
+      "Quartile": "Q3",
+      "Count": 27,
+      "Base": 33.3,
+      "SoftPrompt": 18.5,
+      "LoRA": 29.6,
+      "FullFT": 11.1
+    },
+    {
+      "Quartile": "Q4 (Longest)",
+      "Count": 23,
+      "Base": 8.7,
+      "SoftPrompt": 13.0,
+      "LoRA": 21.7,
+      "FullFT": 13.0
+    }
+  ],
+  "error_magnitude": [
+    {
+      "Category": "\u226410%",
+      "Base": 4,
+      "SoftPrompt": 5,
+      "LoRA": 4,
+      "FullFT": 6
+    },
+    {
+      "Category": "10\u201350%",
+      "Base": 23,
+      "SoftPrompt": 28,
+      "LoRA": 22,
+      "FullFT": 25
+    },
+    {
+      "Category": "50\u2013100%",
+      "Base": 20,
+      "SoftPrompt": 21,
+      "LoRA": 22,
+      "FullFT": 28
+    },
+    {
+      "Category": ">100%",
+      "Base": 15,
+      "SoftPrompt": 18,
+      "LoRA": 16,
+      "FullFT": 17
+    },
+    {
+      "Category": "Truncated",
+      "Base": 4,
+      "SoftPrompt": 0,
+      "LoRA": 0,
+      "FullFT": 0
+    },
+    {
+      "Category": "Unextracted",
+      "Base": 0,
+      "SoftPrompt": 0,
+      "LoRA": 0,
+      "FullFT": 0
+    }
+  ],
+  "all_4_correct": 12,
+  "all_4_incorrect": 47
+}

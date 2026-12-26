@@ -1,0 +1,16 @@
+{
+  "elapsed_s": 38.390838861465454,
+  "peak_vram_gb": 1.9164471626281738,
+  "batch_stats": [
+    {
+      "batch": 1,
+      "n": 100,
+      "correct": 24,
+      "incorrect": 76,
+      "truncated": 0,
+      "seconds": 38.390838861465454,
+      "tokens_per_s": 253.1333070128451,
+      "peak_vram_gb": 1.9164471626281738
+    }
+  ]
+}

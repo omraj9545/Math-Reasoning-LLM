@@ -1,0 +1,6 @@
+[base_test100] Total=100, Already done=0, Remaining=100
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:26,  1.97it/s]Loading weights:  59%|█████▉    | 172/290 [00:00<00:00, 374.73it/s]Loading weights:  93%|█████████▎| 270/290 [00:00<00:00, 417.87it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 342.19it/s]
+[base_test100] Model loaded in 5.22s | GPU=Tesla T4 | VRAM=0.920 GiB
+[base_test100] Batch 1/1 (n=100) | 21.4s | 1323.7 tok/s | correct=34, incorrect=66 (34.0%) | trunc=4 | peak_VRAM=1.96 GiB | progress=100/100
+[base_test100] COMPLETED — 34 correct / 66 incorrect (34.00%)
+[base_test100] Saved scores to /content/drive/MyDrive/math_reasoning_comparison/scores/base_test100_scores.json

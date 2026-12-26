@@ -1,0 +1,10 @@
+{
+  "state": "completed",
+  "updated_at": "2026-12-25 22:11:16",
+  "global_step": 872,
+  "total_steps": 872,
+  "best_val_loss": 0.46720385645052737,
+  "best_step": 436,
+  "adapter_dir": "/content/drive/MyDrive/math_reasoning_comparison/models/lora_best",
+  "summary_path": "/content/drive/MyDrive/math_reasoning_comparison/scores/lora_summary.json"
+}

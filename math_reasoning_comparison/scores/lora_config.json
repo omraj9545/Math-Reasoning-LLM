@@ -1,0 +1,30 @@
+{
+  "project_dir": "/content/drive/MyDrive/math_reasoning_comparison",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "epochs": 2,
+  "micro_batch_size": 4,
+  "grad_accum_steps": 4,
+  "lr": 0.0002,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.05,
+  "max_grad_norm": 1.0,
+  "max_seq_len": 512,
+  "val_every": 100,
+  "ckpt_every": 200,
+  "seed": 42,
+  "fresh": true,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "effective_batch_size": 16,
+  "system_prompt": "You are a helpful math tutor. Solve the following math problem step by step, clearly showing your reasoning, and state the final numerical answer clearly at the end."
+}

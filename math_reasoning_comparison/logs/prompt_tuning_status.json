@@ -1,0 +1,10 @@
+{
+  "state": "completed",
+  "updated_at": "2026-12-25 22:45:41",
+  "global_step": 872,
+  "total_steps": 872,
+  "best_val_loss": 0.4932784879588553,
+  "best_step": 800,
+  "adapter_dir": "/content/drive/MyDrive/math_reasoning_comparison/models/prompt_tuning_best",
+  "summary_path": "/content/drive/MyDrive/math_reasoning_comparison/scores/prompt_tuning_summary.json"
+}

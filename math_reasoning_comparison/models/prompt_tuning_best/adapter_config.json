@@ -1,0 +1,19 @@
+{
+  "auto_mapping": null,
+  "base_model_name_or_path": "Qwen/Qwen2.5-0.5B-Instruct",
+  "inference_mode": true,
+  "modules_to_save": null,
+  "num_attention_heads": 14,
+  "num_layers": 24,
+  "num_transformer_submodules": 1,
+  "num_virtual_tokens": 32,
+  "peft_type": "PROMPT_TUNING",
+  "peft_version": "0.22.0",
+  "prompt_tuning_init": "TEXT",
+  "prompt_tuning_init_text": "You are a helpful math tutor. Solve the following grade-school math word problem step by step, clearly showing every calculation, and state the final numerical answer clearly.",
+  "revision": null,
+  "task_type": "CAUSAL_LM",
+  "token_dim": 896,
+  "tokenizer_kwargs": null,
+  "tokenizer_name_or_path": "Qwen/Qwen2.5-0.5B-Instruct"
+}

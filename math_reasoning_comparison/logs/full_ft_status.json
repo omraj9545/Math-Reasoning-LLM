@@ -1,0 +1,11 @@
+{
+  "state": "running",
+  "updated_at": "2026-12-25 21:06:53",
+  "global_step": 800,
+  "total_steps": 872,
+  "epoch": 1.835,
+  "train_loss": 0.3714,
+  "best_val_loss": 0.5106,
+  "peak_vram_gb": 9.78,
+  "eta_min": 2.2
+}

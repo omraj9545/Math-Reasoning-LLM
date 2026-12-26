@@ -1,0 +1,109 @@
+[lora] Encoded train=6973, val=500 | epochs=2, steps/ep=436, total_steps=872, warmup=44, eff_bs=16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:02<10:03,  2.09s/it]Loading weights:  39%|███▉      | 113/290 [00:02<00:02, 71.31it/s]Loading weights:  58%|█████▊    | 169/290 [00:02<00:01, 86.61it/s]Loading weights:  71%|███████   | 205/290 [00:03<00:00, 89.90it/s]Loading weights:  80%|███████▉  | 231/290 [00:03<00:00, 87.06it/s]Loading weights:  87%|████████▋ | 251/290 [00:03<00:00, 88.88it/s]Loading weights:  92%|█████████▏| 267/290 [00:03<00:00, 87.48it/s]Loading weights:  97%|█████████▋| 281/290 [00:03<00:00, 81.92it/s]Loading weights: 100%|██████████| 290/290 [00:03<00:00, 73.03it/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+[lora] Loaded & wrapped Qwen/Qwen2.5-0.5B-Instruct in 5.35s | r=16, alpha=32, dropout=0.05
+[lora] Parameters: base_frozen=494,032,768 | trainable_lora=8,798,208 (1.750% of total 502,830,976)
+[lora] Step 0 (untuned base) | val_loss=0.6820 | val_ppl=1.98 | val_tokens=47,378
+[lora] step   1/872 (ep 0.00) | loss=0.7660 | lr=4.55e-06 | gnorm=2.94 | tok/s=1454 | peak_VRAM=2.38 GiB | elapsed=0.0m | ETA=35.2m
+[lora] step   5/872 (ep 0.01) | loss=0.6226 | lr=2.27e-05 | gnorm=2.08 | tok/s=1880 | peak_VRAM=2.54 GiB | elapsed=0.2m | ETA=26.9m
+[lora] step  25/872 (ep 0.06) | loss=0.5005 | lr=1.14e-04 | gnorm=1.06 | tok/s=2002 | peak_VRAM=2.64 GiB | elapsed=0.8m | ETA=26.1m
+[lora] step  50/872 (ep 0.11) | loss=0.4733 | lr=2.00e-04 | gnorm=0.88 | tok/s=1864 | peak_VRAM=2.64 GiB | elapsed=1.5m | ETA=24.9m
+[lora] step  75/872 (ep 0.17) | loss=0.5121 | lr=1.99e-04 | gnorm=0.85 | tok/s=1760 | peak_VRAM=2.69 GiB | elapsed=2.3m | ETA=25.1m
+[lora] step 100/872 (ep 0.23) | loss=0.5325 | lr=1.98e-04 | gnorm=0.75 | tok/s=1586 | peak_VRAM=2.69 GiB | elapsed=3.1m | ETA=24.6m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[lora] >>> VAL step 100: val_loss=0.4904 | val_ppl=1.63 | NEW BEST (saved adapter in 0.9s)
+[lora] step 125/872 (ep 0.29) | loss=0.5054 | lr=1.95e-04 | gnorm=0.71 | tok/s=1933 | peak_VRAM=3.53 GiB | elapsed=4.2m | ETA=23.2m
+[lora] step 150/872 (ep 0.34) | loss=0.4999 | lr=1.92e-04 | gnorm=1.22 | tok/s=1072 | peak_VRAM=3.53 GiB | elapsed=5.0m | ETA=23.1m
+[lora] step 175/872 (ep 0.40) | loss=0.4714 | lr=1.88e-04 | gnorm=0.72 | tok/s=1744 | peak_VRAM=3.53 GiB | elapsed=5.8m | ETA=22.3m
+[lora] step 200/872 (ep 0.46) | loss=0.6224 | lr=1.83e-04 | gnorm=0.88 | tok/s=1844 | peak_VRAM=3.53 GiB | elapsed=6.6m | ETA=20.6m
+[lora] >>> VAL step 200: val_loss=0.4791 | val_ppl=1.61 | NEW BEST (saved adapter in 1.1s)
+[lora] Saved resumable checkpoint (latest_state.pt) in 0.8s
+[lora] step 225/872 (ep 0.52) | loss=0.4525 | lr=1.78e-04 | gnorm=0.90 | tok/s=1810 | peak_VRAM=3.59 GiB | elapsed=7.7m | ETA=20.4m
+[lora] step 250/872 (ep 0.57) | loss=0.6123 | lr=1.71e-04 | gnorm=0.76 | tok/s=1845 | peak_VRAM=3.59 GiB | elapsed=8.5m | ETA=19.7m
+[lora] step 275/872 (ep 0.63) | loss=0.4267 | lr=1.64e-04 | gnorm=0.77 | tok/s=1499 | peak_VRAM=3.59 GiB | elapsed=9.3m | ETA=19.7m
+[lora] step 300/872 (ep 0.69) | loss=0.4442 | lr=1.57e-04 | gnorm=0.78 | tok/s=1767 | peak_VRAM=3.59 GiB | elapsed=10.1m | ETA=18.0m
+[lora] >>> VAL step 300: val_loss=0.4752 | val_ppl=1.61 | NEW BEST (saved adapter in 1.1s)
+[lora] step 325/872 (ep 0.75) | loss=0.5540 | lr=1.49e-04 | gnorm=0.79 | tok/s=1633 | peak_VRAM=3.59 GiB | elapsed=11.2m | ETA=17.6m
+[lora] step 350/872 (ep 0.80) | loss=0.5707 | lr=1.40e-04 | gnorm=0.80 | tok/s=1887 | peak_VRAM=3.59 GiB | elapsed=12.0m | ETA=16.5m
+[lora] step 375/872 (ep 0.86) | loss=0.4541 | lr=1.31e-04 | gnorm=0.73 | tok/s=1519 | peak_VRAM=3.59 GiB | elapsed=12.8m | ETA=16.2m
+[lora] step 400/872 (ep 0.92) | loss=0.4592 | lr=1.22e-04 | gnorm=0.74 | tok/s=1685 | peak_VRAM=3.59 GiB | elapsed=13.6m | ETA=15.1m
+[lora] >>> VAL step 400: val_loss=0.4701 | val_ppl=1.60 | NEW BEST (saved adapter in 0.9s)
+[lora] Saved resumable checkpoint (latest_state.pt) in 0.7s
+[lora] step 425/872 (ep 0.97) | loss=0.4921 | lr=1.13e-04 | gnorm=0.77 | tok/s=1815 | peak_VRAM=3.59 GiB | elapsed=14.7m | ETA=14.5m
+[lora] step 436/872 (ep 1.00) | loss=0.5238 | lr=1.09e-04 | gnorm=0.82 | tok/s=1233 | peak_VRAM=3.59 GiB | elapsed=15.0m | ETA=13.7m
+[lora] >>> VAL step 436: val_loss=0.4672 | val_ppl=1.60 | NEW BEST (saved adapter in 0.9s)
+[lora] Saved resumable checkpoint (latest_state.pt) in 0.8s
+[lora] step 450/872 (ep 1.03) | loss=0.3389 | lr=1.03e-04 | gnorm=0.71 | tok/s=1537 | peak_VRAM=3.59 GiB | elapsed=15.8m | ETA=13.6m
+[lora] step 475/872 (ep 1.09) | loss=0.5242 | lr=9.39e-05 | gnorm=0.82 | tok/s=1739 | peak_VRAM=3.59 GiB | elapsed=16.6m | ETA=12.1m
+[lora] step 500/872 (ep 1.15) | loss=0.4176 | lr=8.45e-05 | gnorm=0.82 | tok/s=1966 | peak_VRAM=3.59 GiB | elapsed=17.4m | ETA=11.5m
+[lora] >>> VAL step 500: val_loss=0.4773 | val_ppl=1.61 (best=0.4672 @ step 436)
+[lora] step 525/872 (ep 1.20) | loss=0.4208 | lr=7.52e-05 | gnorm=0.86 | tok/s=1770 | peak_VRAM=3.59 GiB | elapsed=18.4m | ETA=11.1m
+[lora] step 550/872 (ep 1.26) | loss=0.3216 | lr=6.62e-05 | gnorm=0.85 | tok/s=1958 | peak_VRAM=3.59 GiB | elapsed=19.2m | ETA=9.8m
+[lora] step 575/872 (ep 1.32) | loss=0.3982 | lr=5.74e-05 | gnorm=0.80 | tok/s=1940 | peak_VRAM=3.59 GiB | elapsed=20.0m | ETA=9.0m
+[lora] step 600/872 (ep 1.38) | loss=0.4271 | lr=4.90e-05 | gnorm=0.90 | tok/s=1461 | peak_VRAM=3.59 GiB | elapsed=20.8m | ETA=8.5m
+[lora] >>> VAL step 600: val_loss=0.4769 | val_ppl=1.61 (best=0.4672 @ step 436)
+[lora] Saved resumable checkpoint (latest_state.pt) in 0.6s
+[lora] step 625/872 (ep 1.43) | loss=0.4116 | lr=4.11e-05 | gnorm=0.87 | tok/s=1999 | peak_VRAM=3.59 GiB | elapsed=21.8m | ETA=7.8m
+[lora] step 650/872 (ep 1.49) | loss=0.3600 | lr=3.37e-05 | gnorm=0.74 | tok/s=1904 | peak_VRAM=3.59 GiB | elapsed=22.6m | ETA=6.9m
+[lora] step 675/872 (ep 1.55) | loss=0.4136 | lr=2.69e-05 | gnorm=1.07 | tok/s=1349 | peak_VRAM=3.59 GiB | elapsed=23.4m | ETA=6.2m
+[lora] step 700/872 (ep 1.61) | loss=0.3862 | lr=2.08e-05 | gnorm=0.88 | tok/s=1859 | peak_VRAM=3.59 GiB | elapsed=24.2m | ETA=5.3m
+[lora] >>> VAL step 700: val_loss=0.4762 | val_ppl=1.61 (best=0.4672 @ step 436)
+[lora] step 725/872 (ep 1.66) | loss=0.3947 | lr=1.54e-05 | gnorm=0.85 | tok/s=1606 | peak_VRAM=3.59 GiB | elapsed=25.2m | ETA=4.7m
+[lora] step 750/872 (ep 1.72) | loss=0.3571 | lr=1.07e-05 | gnorm=0.70 | tok/s=1735 | peak_VRAM=3.59 GiB | elapsed=26.0m | ETA=3.7m
+[lora] step 775/872 (ep 1.78) | loss=0.3601 | lr=6.83e-06 | gnorm=0.76 | tok/s=1921 | peak_VRAM=3.59 GiB | elapsed=26.8m | ETA=3.0m
+[lora] step 800/872 (ep 1.83) | loss=0.4997 | lr=3.81e-06 | gnorm=0.74 | tok/s=1743 | peak_VRAM=3.59 GiB | elapsed=27.5m | ETA=2.2m
+[lora] >>> VAL step 800: val_loss=0.4747 | val_ppl=1.61 (best=0.4672 @ step 436)
+[lora] Saved resumable checkpoint (latest_state.pt) in 0.7s
+[lora] step 825/872 (ep 1.89) | loss=0.4029 | lr=1.65e-06 | gnorm=0.85 | tok/s=1937 | peak_VRAM=3.59 GiB | elapsed=28.6m | ETA=1.5m
+[lora] step 850/872 (ep 1.95) | loss=0.3940 | lr=3.81e-07 | gnorm=0.88 | tok/s=1839 | peak_VRAM=3.59 GiB | elapsed=29.4m | ETA=0.7m
+[lora] step 872/872 (ep 2.00) | loss=0.3200 | lr=7.20e-10 | gnorm=0.98 | tok/s=1323 | peak_VRAM=3.59 GiB | elapsed=30.0m | ETA=0.0m
+[lora] >>> VAL step 872: val_loss=0.4746 | val_ppl=1.61 (best=0.4672 @ step 436)
+[lora] Saved resumable checkpoint (latest_state.pt) in 0.7s
+
+[lora] TRAINING COMPLETED in 30.33 min!
+{
+  "method": "lora",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "total_params": 502830976,
+  "base_frozen_params": 494032768,
+  "trainable_params": 8798208,
+  "trainable_pct": 1.7497346861940344,
+  "train_examples": 6973,
+  "val_examples": 500,
+  "epochs": 2,
+  "total_steps": 872,
+  "tokens_seen": 2817698,
+  "lr": 0.0002,
+  "weight_decay": 0.01,
+  "effective_batch_size": 16,
+  "max_seq_len": 512,
+  "base_val_loss": 0.6819908447729398,
+  "base_val_ppl": 1.9778113306888232,
+  "best_val_loss": 0.46720385645052737,
+  "best_val_ppl": 1.595526628661483,
+  "best_step": 436,
+  "final_val_loss": 0.4746361141131564,
+  "final_val_ppl": 1.6074291702615042,
+  "train_wall_time_s": 1819.6092112064362,
+  "avg_tokens_per_s": 1548.5182107491155,
+  "peak_vram_gb": 3.5912375450134277,
+  "saved_adapter_size_mb": 44.506653785705566,
+  "best_adapter_dir": "/content/drive/MyDrive/math_reasoning_comparison/models/lora_best",
+  "gpu_name": "Tesla T4",
+  "seed": 42
+}

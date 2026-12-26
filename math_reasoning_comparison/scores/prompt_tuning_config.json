@@ -1,0 +1,20 @@
+{
+  "project_dir": "/content/drive/MyDrive/math_reasoning_comparison",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "num_virtual_tokens": 32,
+  "epochs": 2,
+  "micro_batch_size": 4,
+  "grad_accum_steps": 4,
+  "lr": 0.01,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.05,
+  "max_grad_norm": 1.0,
+  "max_seq_len": 512,
+  "val_every": 100,
+  "ckpt_every": 200,
+  "seed": 42,
+  "fresh": true,
+  "init_text": "You are a helpful math tutor. Solve the following grade-school math word problem step by step, clearly showing every calculation, and state the final numerical answer clearly.",
+  "effective_batch_size": 16,
+  "system_prompt": "You are a helpful math tutor. Solve the following math problem step by step, clearly showing your reasoning, and state the final numerical answer clearly at the end."
+}

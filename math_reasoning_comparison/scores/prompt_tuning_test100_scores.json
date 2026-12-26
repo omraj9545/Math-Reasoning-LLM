@@ -1,0 +1,31 @@
+{
+  "n_examples": 100,
+  "correct": 28,
+  "incorrect": 72,
+  "accuracy": 0.28,
+  "ci_95_bootstrap": [
+    0.19,
+    0.37
+  ],
+  "n_truncated": 0,
+  "truncation_rate": 0.0,
+  "n_unextracted": 0,
+  "avg_gen_tokens": 97.64,
+  "median_gen_tokens": 83.5,
+  "total_gen_tokens": 9764,
+  "system_prompt": "You are a helpful math tutor. Solve the following math problem step by step, clearly showing your reasoning, and state the final numerical answer clearly at the end.",
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "seed": 42,
+  "eval_wall_time_s": 11.693763017654419,
+  "tokens_per_s": 834.9750191840728,
+  "ms_per_example": 116.93763017654419,
+  "batch_size": 100,
+  "run_name": "prompt_tuning_test100",
+  "model_path": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter_path": "/content/drive/MyDrive/math_reasoning_comparison/models/prompt_tuning_best",
+  "split_file": "/content/drive/MyDrive/math_reasoning_comparison/data/test_100.jsonl",
+  "peak_vram_gb": 2.732236862182617,
+  "gpu_name": "Tesla T4",
+  "predictions_path": "/content/drive/MyDrive/math_reasoning_comparison/outputs/prompt_tuning_test100_predictions.jsonl"
+}

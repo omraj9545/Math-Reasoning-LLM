@@ -1,0 +1,7 @@
+{
+  "overall": 0.965,
+  "self_attn": 0.4835,
+  "mlp": 2.2241,
+  "embed_tokens": 0.0,
+  "non_finite_tensors": 0
+}

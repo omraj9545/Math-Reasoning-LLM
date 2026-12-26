@@ -1,0 +1,9 @@
+[lora_test100] Total=100, Already done=0, Remaining=100
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:02,  2.35it/s]Loading weights:  59%|█████▉    | 171/290 [00:00<00:00, 421.25it/s]Loading weights:  91%|█████████ | 264/290 [00:00<00:00, 468.85it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 388.53it/s]
+[lora_test100] Merging LoRA adapter from /content/drive/MyDrive/math_reasoning_comparison/models/lora_best...
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+[lora_test100] Model loaded in 6.95s | GPU=Tesla T4 | VRAM=0.928 GiB
+[lora_test100] Batch 1/1 (n=100) | 7.3s | 1216.6 tok/s | correct=36, incorrect=64 (36.0%) | trunc=0 | peak_VRAM=1.67 GiB | progress=100/100
+[lora_test100] COMPLETED — 36 correct / 64 incorrect (36.00%)
+[lora_test100] Saved scores to /content/drive/MyDrive/math_reasoning_comparison/scores/lora_test100_scores.json

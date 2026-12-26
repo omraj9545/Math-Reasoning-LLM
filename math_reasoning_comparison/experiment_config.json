@@ -1,0 +1,12 @@
+{
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset_name": "openai/gsm8k",
+  "dataset_config": "main",
+  "seed": 42,
+  "n_val": 500,
+  "n_test_active": 100,
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "system_prompt": "You are a helpful math tutor. Solve the following math problem step by step, clearly showing your reasoning, and state the final numerical answer clearly at the end.",
+  "primary_metric": "math_answer_accuracy"
+}

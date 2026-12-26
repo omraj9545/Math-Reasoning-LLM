@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "run_name": "base_test100",
+  "updated_at": "2026-12-25 20:02:10",
+  "done": 100,
+  "total": 100,
+  "score_path": "/content/drive/MyDrive/math_reasoning_comparison/scores/base_test100_scores.json"
+}

@@ -1,0 +1,124 @@
+{
+  "paired_stats": {
+    "base_correct": 34,
+    "ft_correct": 24,
+    "delta_pp": -10.0,
+    "delta_ci_95_pp": [
+      -19.0,
+      -1.0
+    ],
+    "both_correct": 17,
+    "only_ft_correct": 7,
+    "only_base_correct": 17,
+    "both_incorrect": 59,
+    "mcnemar_exact_p": 0.06391465663909912
+  },
+  "complexity_slices": [
+    {
+      "Complexity": "1-2 steps",
+      "Count": 24,
+      "Base (%)": 54.2,
+      "Full FT (%)": 41.7,
+      "Delta (pp)": -12.5,
+      "Base Avg Tok": 215.2,
+      "FT Avg Tok": 58.9
+    },
+    {
+      "Complexity": "3-4 steps",
+      "Count": 55,
+      "Base (%)": 34.5,
+      "Full FT (%)": 25.5,
+      "Delta (pp)": -9.1,
+      "Base Avg Tok": 285.1,
+      "FT Avg Tok": 98.9
+    },
+    {
+      "Complexity": "5-6 steps",
+      "Count": 19,
+      "Base (%)": 10.5,
+      "Full FT (%)": 0.0,
+      "Delta (pp)": -10.5,
+      "Base Avg Tok": 344.4,
+      "FT Avg Tok": 130.4
+    },
+    {
+      "Complexity": "7+ steps",
+      "Count": 2,
+      "Base (%)": 0.0,
+      "Full FT (%)": 0.0,
+      "Delta (pp)": 0.0,
+      "Base Avg Tok": 443.0,
+      "FT Avg Tok": 193.0
+    }
+  ],
+  "length_quartiles": [
+    {
+      "Length Quartile": "Q1 (Shortest)",
+      "Count": 25,
+      "Base (%)": 48.0,
+      "Full FT (%)": 44.0,
+      "Delta (pp)": -4.0
+    },
+    {
+      "Length Quartile": "Q2",
+      "Count": 25,
+      "Base (%)": 44.0,
+      "Full FT (%)": 28.0,
+      "Delta (pp)": -16.0
+    },
+    {
+      "Length Quartile": "Q3",
+      "Count": 27,
+      "Base (%)": 33.3,
+      "Full FT (%)": 11.1,
+      "Delta (pp)": -22.2
+    },
+    {
+      "Length Quartile": "Q4 (Longest)",
+      "Count": 23,
+      "Base (%)": 8.7,
+      "Full FT (%)": 13.0,
+      "Delta (pp)": 4.3
+    }
+  ],
+  "error_magnitude_shift": [
+    {
+      "Category": "Near miss (\u226410%)",
+      "Base": 4,
+      "Full FT": 6
+    },
+    {
+      "Category": "Moderate (10\u201350%)",
+      "Base": 23,
+      "Full FT": 25
+    },
+    {
+      "Category": "Large (50\u2013100%)",
+      "Base": 20,
+      "Full FT": 28
+    },
+    {
+      "Category": "Severe (>100% off)",
+      "Base": 15,
+      "Full FT": 17
+    },
+    {
+      "Category": "Truncated (512 tok)",
+      "Base": 4,
+      "Full FT": 0
+    },
+    {
+      "Category": "Unextracted",
+      "Base": 0,
+      "Full FT": 0
+    }
+  ],
+  "token_stats": {
+    "base_avg_tok": 282.76,
+    "base_med_tok": 257.0,
+    "ft_avg_tok": 97.18,
+    "ft_med_tok": 88.0,
+    "length_reduction_pct": 65.63163106521431
+  },
+  "ft_conclusion_phrase_count": 100
+}

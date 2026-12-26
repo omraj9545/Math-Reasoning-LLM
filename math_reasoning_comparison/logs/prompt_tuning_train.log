@@ -1,0 +1,98 @@
+[pt] Encoded train=6973, val=500 | epochs=2, steps/ep=436, total_steps=872, warmup=44, eff_bs=16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:26,  1.97it/s]Loading weights:  63%|██████▎   | 183/290 [00:00<00:00, 397.15it/s]Loading weights:  99%|█████████▊| 286/290 [00:00<00:00, 460.50it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 365.83it/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[pt] Loaded & wrapped Qwen/Qwen2.5-0.5B-Instruct in 2.91s | num_virtual_tokens=32
+[pt] Parameters: base_frozen=494,032,768 | trainable_prompt=28,672 (0.00580% of total 494,061,440)
+[pt] Step 0 (init text soft prompt) | val_loss=0.7179 | val_ppl=2.05 | val_tokens=47,378
+[pt] step   1/872 (ep 0.00) | loss=0.8026 | lr=2.27e-04 | gnorm=1.477 | tok/s=2621 | peak_VRAM=2.35 GiB | elapsed=0.0m | ETA=19.5m
+[pt] step   5/872 (ep 0.01) | loss=0.5909 | lr=1.14e-03 | gnorm=0.806 | tok/s=2889 | peak_VRAM=2.49 GiB | elapsed=0.1m | ETA=16.7m
+[pt] step  25/872 (ep 0.06) | loss=0.5097 | lr=5.68e-03 | gnorm=0.647 | tok/s=2975 | peak_VRAM=2.59 GiB | elapsed=0.5m | ETA=15.8m
+[pt] step  50/872 (ep 0.11) | loss=0.4846 | lr=1.00e-02 | gnorm=0.155 | tok/s=2627 | peak_VRAM=2.59 GiB | elapsed=0.9m | ETA=15.9m
+[pt] step  75/872 (ep 0.17) | loss=0.5346 | lr=9.97e-03 | gnorm=0.138 | tok/s=2735 | peak_VRAM=2.60 GiB | elapsed=1.5m | ETA=16.2m
+[pt] step 100/872 (ep 0.23) | loss=0.5618 | lr=9.89e-03 | gnorm=0.163 | tok/s=2817 | peak_VRAM=2.62 GiB | elapsed=1.9m | ETA=15.0m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[pt] >>> VAL step 100: val_loss=0.5037 | val_ppl=1.65 | NEW BEST (saved in 0.69s)
+[pt] step 125/872 (ep 0.29) | loss=0.5188 | lr=9.77e-03 | gnorm=0.054 | tok/s=2751 | peak_VRAM=3.51 GiB | elapsed=2.7m | ETA=14.7m
+[pt] step 150/872 (ep 0.34) | loss=0.5326 | lr=9.61e-03 | gnorm=0.090 | tok/s=2828 | peak_VRAM=3.51 GiB | elapsed=3.2m | ETA=14.4m
+[pt] step 175/872 (ep 0.40) | loss=0.4804 | lr=9.40e-03 | gnorm=0.049 | tok/s=2638 | peak_VRAM=3.51 GiB | elapsed=3.7m | ETA=13.7m
+[pt] step 200/872 (ep 0.46) | loss=0.6362 | lr=9.16e-03 | gnorm=0.061 | tok/s=2559 | peak_VRAM=3.51 GiB | elapsed=4.2m | ETA=13.2m
+[pt] >>> VAL step 200: val_loss=0.4997 | val_ppl=1.65 | NEW BEST (saved in 0.75s)
+[pt] Saved resumable checkpoint (latest_state.pt) in 0.05s
+[pt] step 225/872 (ep 0.52) | loss=0.4902 | lr=8.88e-03 | gnorm=0.122 | tok/s=2839 | peak_VRAM=3.57 GiB | elapsed=4.9m | ETA=12.7m
+[pt] step 250/872 (ep 0.57) | loss=0.6359 | lr=8.56e-03 | gnorm=0.069 | tok/s=2672 | peak_VRAM=3.57 GiB | elapsed=5.4m | ETA=12.6m
+[pt] step 275/872 (ep 0.63) | loss=0.4586 | lr=8.21e-03 | gnorm=0.042 | tok/s=2480 | peak_VRAM=3.57 GiB | elapsed=5.9m | ETA=12.8m
+[pt] step 300/872 (ep 0.69) | loss=0.4609 | lr=7.84e-03 | gnorm=0.048 | tok/s=2840 | peak_VRAM=3.57 GiB | elapsed=6.4m | ETA=11.4m
+[pt] >>> VAL step 300: val_loss=0.4990 | val_ppl=1.65 | NEW BEST (saved in 0.69s)
+[pt] step 325/872 (ep 0.75) | loss=0.5897 | lr=7.43e-03 | gnorm=0.061 | tok/s=2819 | peak_VRAM=3.57 GiB | elapsed=7.2m | ETA=10.8m
+[pt] step 350/872 (ep 0.80) | loss=0.5820 | lr=7.01e-03 | gnorm=0.041 | tok/s=2631 | peak_VRAM=3.57 GiB | elapsed=7.7m | ETA=10.5m
+[pt] step 375/872 (ep 0.86) | loss=0.4823 | lr=6.57e-03 | gnorm=0.048 | tok/s=2606 | peak_VRAM=3.57 GiB | elapsed=8.2m | ETA=10.0m
+[pt] step 400/872 (ep 0.92) | loss=0.4834 | lr=6.11e-03 | gnorm=0.049 | tok/s=2632 | peak_VRAM=3.57 GiB | elapsed=8.7m | ETA=9.3m
+[pt] >>> VAL step 400: val_loss=0.4976 | val_ppl=1.64 | NEW BEST (saved in 0.67s)
+[pt] Saved resumable checkpoint (latest_state.pt) in 0.04s
+[pt] step 425/872 (ep 0.97) | loss=0.5305 | lr=5.64e-03 | gnorm=0.046 | tok/s=2631 | peak_VRAM=3.57 GiB | elapsed=9.4m | ETA=8.9m
+[pt] step 436/872 (ep 1.00) | loss=0.5564 | lr=5.44e-03 | gnorm=0.054 | tok/s=2396 | peak_VRAM=3.57 GiB | elapsed=9.7m | ETA=8.8m
+[pt] >>> VAL step 436: val_loss=0.4965 | val_ppl=1.64 | NEW BEST (saved in 0.67s)
+[pt] Saved resumable checkpoint (latest_state.pt) in 0.05s
+[pt] step 450/872 (ep 1.03) | loss=0.4660 | lr=5.17e-03 | gnorm=0.052 | tok/s=2770 | peak_VRAM=3.57 GiB | elapsed=10.2m | ETA=8.2m
+[pt] step 475/872 (ep 1.09) | loss=0.6883 | lr=4.70e-03 | gnorm=0.066 | tok/s=2494 | peak_VRAM=3.57 GiB | elapsed=10.7m | ETA=7.9m
+[pt] step 500/872 (ep 1.15) | loss=0.5688 | lr=4.23e-03 | gnorm=0.057 | tok/s=2817 | peak_VRAM=3.57 GiB | elapsed=11.2m | ETA=7.4m
+[pt] >>> VAL step 500: val_loss=0.4958 | val_ppl=1.64 | NEW BEST (saved in 0.68s)
+[pt] step 525/872 (ep 1.20) | loss=0.5919 | lr=3.76e-03 | gnorm=0.056 | tok/s=2546 | peak_VRAM=3.57 GiB | elapsed=11.9m | ETA=7.3m
+[pt] step 550/872 (ep 1.26) | loss=0.4263 | lr=3.31e-03 | gnorm=0.047 | tok/s=2766 | peak_VRAM=3.57 GiB | elapsed=12.4m | ETA=6.5m
+[pt] step 575/872 (ep 1.32) | loss=0.5087 | lr=2.87e-03 | gnorm=0.041 | tok/s=2727 | peak_VRAM=3.57 GiB | elapsed=12.9m | ETA=6.0m
+[pt] step 600/872 (ep 1.38) | loss=0.5780 | lr=2.45e-03 | gnorm=0.050 | tok/s=2766 | peak_VRAM=3.57 GiB | elapsed=13.5m | ETA=5.5m
+[pt] >>> VAL step 600: val_loss=0.4949 | val_ppl=1.64 | NEW BEST (saved in 0.64s)
+[pt] Saved resumable checkpoint (latest_state.pt) in 0.05s
+[pt] step 625/872 (ep 1.43) | loss=0.5693 | lr=2.05e-03 | gnorm=0.054 | tok/s=2832 | peak_VRAM=3.57 GiB | elapsed=14.2m | ETA=4.9m
+[pt] step 650/872 (ep 1.49) | loss=0.5141 | lr=1.69e-03 | gnorm=0.051 | tok/s=2744 | peak_VRAM=3.57 GiB | elapsed=14.7m | ETA=4.5m
+[pt] step 675/872 (ep 1.55) | loss=0.5652 | lr=1.35e-03 | gnorm=0.057 | tok/s=2710 | peak_VRAM=3.57 GiB | elapsed=15.2m | ETA=4.0m
+[pt] step 700/872 (ep 1.61) | loss=0.5405 | lr=1.04e-03 | gnorm=0.047 | tok/s=2585 | peak_VRAM=3.57 GiB | elapsed=15.7m | ETA=3.5m
+[pt] >>> VAL step 700: val_loss=0.4941 | val_ppl=1.64 | NEW BEST (saved in 0.68s)
+[pt] step 725/872 (ep 1.66) | loss=0.5035 | lr=7.68e-04 | gnorm=0.049 | tok/s=2848 | peak_VRAM=3.57 GiB | elapsed=16.5m | ETA=3.0m
+[pt] step 750/872 (ep 1.72) | loss=0.4831 | lr=5.35e-04 | gnorm=0.044 | tok/s=2517 | peak_VRAM=3.57 GiB | elapsed=17.0m | ETA=2.4m
+[pt] step 775/872 (ep 1.78) | loss=0.5206 | lr=3.42e-04 | gnorm=0.044 | tok/s=2756 | peak_VRAM=3.57 GiB | elapsed=17.5m | ETA=1.9m
+[pt] step 800/872 (ep 1.83) | loss=0.6376 | lr=1.91e-04 | gnorm=0.042 | tok/s=2362 | peak_VRAM=3.57 GiB | elapsed=18.0m | ETA=1.5m
+[pt] >>> VAL step 800: val_loss=0.4933 | val_ppl=1.64 | NEW BEST (saved in 0.65s)
+[pt] Saved resumable checkpoint (latest_state.pt) in 0.05s
+[pt] step 825/872 (ep 1.89) | loss=0.5323 | lr=8.27e-05 | gnorm=0.055 | tok/s=2873 | peak_VRAM=3.57 GiB | elapsed=18.7m | ETA=0.9m
+[pt] step 850/872 (ep 1.95) | loss=0.5540 | lr=1.90e-05 | gnorm=0.057 | tok/s=2971 | peak_VRAM=3.57 GiB | elapsed=19.2m | ETA=0.4m
+[pt] step 872/872 (ep 2.00) | loss=0.4818 | lr=3.60e-08 | gnorm=0.065 | tok/s=2288 | peak_VRAM=3.57 GiB | elapsed=19.6m | ETA=0.0m
+[pt] >>> VAL step 872: val_loss=0.4933 | val_ppl=1.64 (best=0.4933 @ step 800)
+[pt] Saved resumable checkpoint (latest_state.pt) in 0.02s
+
+[pt] TRAINING COMPLETED in 19.87 min!
+{
+  "method": "soft_prompt_tuning",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "num_virtual_tokens": 32,
+  "init_text": "You are a helpful math tutor. Solve the following grade-school math word problem step by step, clearly showing every calculation, and state the final numerical answer clearly.",
+  "total_params": 494061440,
+  "base_frozen_params": 494032768,
+  "trainable_params": 28672,
+  "trainable_pct": 0.005803326808908625,
+  "train_examples": 6973,
+  "val_examples": 500,
+  "epochs": 2,
+  "total_steps": 872,
+  "tokens_seen": 2817698,
+  "lr": 0.01,
+  "weight_decay": 0.01,
+  "effective_batch_size": 16,
+  "max_seq_len": 512,
+  "init_val_loss": 0.7178734302661656,
+  "init_val_ppl": 2.050068957247245,
+  "best_val_loss": 0.4932784879588553,
+  "best_val_ppl": 1.6376765310840253,
+  "best_step": 800,
+  "final_val_loss": 0.4932816715700226,
+  "final_val_ppl": 1.6376817448176173,
+  "train_wall_time_s": 1192.0922150611877,
+  "avg_tokens_per_s": 2363.6577476142425,
+  "peak_vram_gb": 3.5692343711853027,
+  "saved_dir_size_kb": 11275.19921875,
+  "saved_weights_only_kb": 112.1171875,
+  "best_adapter_dir": "/content/drive/MyDrive/math_reasoning_comparison/models/prompt_tuning_best",
+  "gpu_name": "Tesla T4",
+  "seed": 42
+}

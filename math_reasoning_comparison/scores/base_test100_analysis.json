@@ -1,0 +1,152 @@
+{
+  "scorecard": [
+    {
+      "Model": "Qwen/Qwen2.5-0.5B-Instruct (Base)",
+      "Questions": 100,
+      "Correct": 34,
+      "Incorrect": 66,
+      "Accuracy (%)": 34.0,
+      "95% Bootstrap CI (%)": "[25.0, 43.0]",
+      "Truncated (512 tok)": 4
+    }
+  ],
+  "by_step_bucket": [
+    {
+      "Difficulty Bucket": "1-2 steps",
+      "Count": 24,
+      "Correct": 13,
+      "Incorrect": 11,
+      "Accuracy (%)": 54.2,
+      "CI Low (%)": 33.3,
+      "CI High (%)": 75.0,
+      "Avg Tokens": 215.2,
+      "Truncated": 0
+    },
+    {
+      "Difficulty Bucket": "3-4 steps",
+      "Count": 55,
+      "Correct": 19,
+      "Incorrect": 36,
+      "Accuracy (%)": 34.5,
+      "CI Low (%)": 21.8,
+      "CI High (%)": 47.3,
+      "Avg Tokens": 285.1,
+      "Truncated": 1
+    },
+    {
+      "Difficulty Bucket": "5-6 steps",
+      "Count": 19,
+      "Correct": 2,
+      "Incorrect": 17,
+      "Accuracy (%)": 10.5,
+      "CI Low (%)": 0.0,
+      "CI High (%)": 26.3,
+      "Avg Tokens": 344.4,
+      "Truncated": 2
+    },
+    {
+      "Difficulty Bucket": "7+ steps",
+      "Count": 2,
+      "Correct": 0,
+      "Incorrect": 2,
+      "Accuracy (%)": 0.0,
+      "CI Low (%)": 0.0,
+      "CI High (%)": 0.0,
+      "Avg Tokens": 443.0,
+      "Truncated": 1
+    }
+  ],
+  "by_q_quartile": [
+    {
+      "Length Quartile": "Q1 (Shortest)",
+      "Word Range": "16-32",
+      "Count": 25,
+      "Correct": 12,
+      "Incorrect": 13,
+      "Accuracy (%)": 48.0,
+      "95% CI (%)": "[28.0, 68.0]",
+      "Truncated": 0
+    },
+    {
+      "Length Quartile": "Q2",
+      "Word Range": "34-42",
+      "Count": 25,
+      "Correct": 11,
+      "Incorrect": 14,
+      "Accuracy (%)": 44.0,
+      "95% CI (%)": "[24.0, 64.0]",
+      "Truncated": 3
+    },
+    {
+      "Length Quartile": "Q3",
+      "Word Range": "44-53",
+      "Count": 27,
+      "Correct": 9,
+      "Incorrect": 18,
+      "Accuracy (%)": 33.3,
+      "95% CI (%)": "[14.8, 51.9]",
+      "Truncated": 0
+    },
+    {
+      "Length Quartile": "Q4 (Longest)",
+      "Word Range": "54-97",
+      "Count": 23,
+      "Correct": 2,
+      "Incorrect": 21,
+      "Accuracy (%)": 8.7,
+      "95% CI (%)": "[0.0, 21.7]",
+      "Truncated": 1
+    }
+  ],
+  "by_truncation": [
+    {
+      "Status": "Completed (EOS)",
+      "Count": 96,
+      "Correct": 34,
+      "Incorrect": 62,
+      "Accuracy (%)": 35.4,
+      "Avg Tokens": 273.2
+    },
+    {
+      "Status": "Truncated (512 tok)",
+      "Count": 4,
+      "Correct": 0,
+      "Incorrect": 4,
+      "Accuracy (%)": 0.0,
+      "Avg Tokens": 512.0
+    }
+  ],
+  "error_breakdown": [
+    {
+      "Error Category": "Moderate error (10\u201350% off)",
+      "Count": 23,
+      "Share of Incorrect (%)": 34.8
+    },
+    {
+      "Error Category": "Large error (50\u2013100% off)",
+      "Count": 20,
+      "Share of Incorrect (%)": 30.3
+    },
+    {
+      "Error Category": "Severe / wrong setup (>100% off)",
+      "Count": 15,
+      "Share of Incorrect (%)": 22.7
+    },
+    {
+      "Error Category": "Near miss (\u226410% off)",
+      "Count": 4,
+      "Share of Incorrect (%)": 6.1
+    },
+    {
+      "Error Category": "Truncated (ran out of 512 tok)",
+      "Count": 4,
+      "Share of Incorrect (%)": 6.1
+    }
+  ],
+  "ci_95": [
+    0.25,
+    0.43
+  ],
+  "passed_median_tokens": 213.0,
+  "incorrect_median_tokens": 323.0
+}

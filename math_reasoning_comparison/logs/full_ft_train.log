@@ -1,0 +1,100 @@
+[full_ft] Loading datasets from /content/drive/MyDrive/math_reasoning_comparison/data...
+[full_ft] Encoded train=6973, val=500 | max_seq_len=512
+[full_ft] Schedule: epochs=2, steps/epoch=436, total_steps=872, warmup_steps=44, eff_bs=16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:02,  1.58it/s]Loading weights:  84%|████████▍ | 243/290 [00:00<00:00, 445.37it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 356.22it/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[full_ft] Loaded Qwen/Qwen2.5-0.5B-Instruct (FP32 master + FP16 AMP + grad_ckpt) in 4.48s
+[full_ft] Parameters: total=494,032,768 | trainable=494,032,768 (100.00%)
+[full_ft] Step 0 (untuned base) | val_loss=0.6821 | val_ppl=1.98 | val_tokens=47,378
+[full_ft] step   1/872 (ep 0.00) | loss=0.7665 | lr=4.55e-07 | gnorm=23.20 | tok/s=1572 | peak_VRAM=9.45 GiB | elapsed=0.0m | ETA=32.6m
+[full_ft] step   5/872 (ep 0.01) | loss=0.5734 | lr=2.27e-06 | gnorm=10.19 | tok/s=1845 | peak_VRAM=9.56 GiB | elapsed=0.2m | ETA=26.9m
+[full_ft] step  25/872 (ep 0.06) | loss=0.5161 | lr=1.14e-05 | gnorm=9.03 | tok/s=1895 | peak_VRAM=9.71 GiB | elapsed=0.7m | ETA=25.1m
+[full_ft] step  50/872 (ep 0.11) | loss=0.5441 | lr=2.00e-05 | gnorm=7.24 | tok/s=1767 | peak_VRAM=9.71 GiB | elapsed=1.5m | ETA=25.2m
+[full_ft] step  75/872 (ep 0.17) | loss=0.5898 | lr=1.99e-05 | gnorm=7.45 | tok/s=1773 | peak_VRAM=9.71 GiB | elapsed=2.3m | ETA=24.0m
+[full_ft] step 100/872 (ep 0.23) | loss=0.6062 | lr=1.98e-05 | gnorm=6.40 | tok/s=1836 | peak_VRAM=9.71 GiB | elapsed=3.0m | ETA=23.1m
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:13<00:00, 13.44s/it]Writing model shards: 100%|██████████| 1/1 [00:13<00:00, 13.44s/it]
+[full_ft] >>> VAL step 100: val_loss=0.5654 | val_ppl=1.76 | NEW BEST (saved in 16.5s)
+[full_ft] step 125/872 (ep 0.29) | loss=0.5694 | lr=1.95e-05 | gnorm=6.37 | tok/s=1878 | peak_VRAM=9.71 GiB | elapsed=4.4m | ETA=25.1m
+[full_ft] step 150/872 (ep 0.34) | loss=0.5949 | lr=1.92e-05 | gnorm=7.56 | tok/s=1738 | peak_VRAM=9.71 GiB | elapsed=5.1m | ETA=21.7m
+[full_ft] step 175/872 (ep 0.40) | loss=0.5275 | lr=1.88e-05 | gnorm=5.76 | tok/s=1738 | peak_VRAM=9.78 GiB | elapsed=5.9m | ETA=21.1m
+[full_ft] step 200/872 (ep 0.46) | loss=0.7165 | lr=1.83e-05 | gnorm=6.19 | tok/s=1738 | peak_VRAM=9.78 GiB | elapsed=6.6m | ETA=20.2m
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:06<00:00,  6.81s/it]Writing model shards: 100%|██████████| 1/1 [00:06<00:00,  6.81s/it]
+[full_ft] >>> VAL step 200: val_loss=0.5559 | val_ppl=1.74 | NEW BEST (saved in 10.3s)
+[full_ft] Saved resumable checkpoint (latest_state.pt) in 177.1s
+[full_ft] step 225/872 (ep 0.52) | loss=0.5086 | lr=1.78e-05 | gnorm=6.21 | tok/s=1767 | peak_VRAM=9.78 GiB | elapsed=10.8m | ETA=20.6m
+[full_ft] step 250/872 (ep 0.57) | loss=0.7082 | lr=1.71e-05 | gnorm=5.56 | tok/s=1356 | peak_VRAM=9.78 GiB | elapsed=11.9m | ETA=25.4m
+[full_ft] step 275/872 (ep 0.63) | loss=0.4733 | lr=1.64e-05 | gnorm=6.30 | tok/s=1648 | peak_VRAM=9.78 GiB | elapsed=12.8m | ETA=22.5m
+[full_ft] step 300/872 (ep 0.69) | loss=0.4830 | lr=1.57e-05 | gnorm=5.19 | tok/s=1818 | peak_VRAM=9.78 GiB | elapsed=13.6m | ETA=17.4m
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:22<00:00, 22.34s/it]Writing model shards: 100%|██████████| 1/1 [00:22<00:00, 22.34s/it]
+[full_ft] >>> VAL step 300: val_loss=0.5394 | val_ppl=1.71 | NEW BEST (saved in 24.7s)
+[full_ft] step 325/872 (ep 0.75) | loss=0.6401 | lr=1.49e-05 | gnorm=6.32 | tok/s=1853 | peak_VRAM=9.78 GiB | elapsed=15.1m | ETA=18.1m
+[full_ft] step 350/872 (ep 0.80) | loss=0.6672 | lr=1.40e-05 | gnorm=5.88 | tok/s=1374 | peak_VRAM=9.78 GiB | elapsed=16.2m | ETA=18.6m
+[full_ft] step 375/872 (ep 0.86) | loss=0.5185 | lr=1.31e-05 | gnorm=5.64 | tok/s=1688 | peak_VRAM=9.78 GiB | elapsed=16.9m | ETA=15.6m
+[full_ft] step 400/872 (ep 0.92) | loss=0.5422 | lr=1.22e-05 | gnorm=5.60 | tok/s=1730 | peak_VRAM=9.78 GiB | elapsed=17.7m | ETA=14.2m
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:26<00:00, 26.79s/it]Writing model shards: 100%|██████████| 1/1 [00:26<00:00, 26.79s/it]
+[full_ft] >>> VAL step 400: val_loss=0.5211 | val_ppl=1.68 | NEW BEST (saved in 29.2s)
+[full_ft] Saved resumable checkpoint (latest_state.pt) in 209.3s
+[full_ft] step 425/872 (ep 0.97) | loss=0.5184 | lr=1.13e-05 | gnorm=5.72 | tok/s=1663 | peak_VRAM=9.78 GiB | elapsed=22.7m | ETA=13.9m
+[full_ft] step 436/872 (ep 1.00) | loss=0.5831 | lr=1.09e-05 | gnorm=5.91 | tok/s=1143 | peak_VRAM=9.78 GiB | elapsed=23.1m | ETA=14.7m
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [02:15<00:00, 135.26s/it]Writing model shards: 100%|██████████| 1/1 [02:15<00:00, 135.26s/it]
+[full_ft] >>> VAL step 436: val_loss=0.5106 | val_ppl=1.67 | NEW BEST (saved in 142.1s)
+[full_ft] Saved resumable checkpoint (latest_state.pt) in 282.8s
+[full_ft] step 450/872 (ep 1.03) | loss=0.2666 | lr=1.03e-05 | gnorm=4.86 | tok/s=1430 | peak_VRAM=9.78 GiB | elapsed=31.1m | ETA=16.3m
+[full_ft] step 475/872 (ep 1.09) | loss=0.4164 | lr=9.39e-06 | gnorm=6.01 | tok/s=1173 | peak_VRAM=9.78 GiB | elapsed=32.5m | ETA=21.9m
+[full_ft] step 500/872 (ep 1.15) | loss=0.3712 | lr=8.45e-06 | gnorm=6.53 | tok/s=1787 | peak_VRAM=9.78 GiB | elapsed=33.7m | ETA=17.6m
+[full_ft] >>> VAL step 500: val_loss=0.5395 | val_ppl=1.72 (best=0.5106 @ step 436)
+[full_ft] step 525/872 (ep 1.20) | loss=0.3292 | lr=7.52e-06 | gnorm=5.50 | tok/s=1396 | peak_VRAM=9.78 GiB | elapsed=35.3m | ETA=14.7m
+[full_ft] step 550/872 (ep 1.26) | loss=0.2689 | lr=6.62e-06 | gnorm=5.80 | tok/s=1591 | peak_VRAM=9.78 GiB | elapsed=38.9m | ETA=12.6m
+[full_ft] step 575/872 (ep 1.32) | loss=0.3084 | lr=5.74e-06 | gnorm=4.77 | tok/s=1788 | peak_VRAM=9.78 GiB | elapsed=39.7m | ETA=10.4m
+[full_ft] step 600/872 (ep 1.38) | loss=0.3562 | lr=4.90e-06 | gnorm=6.22 | tok/s=1747 | peak_VRAM=9.78 GiB | elapsed=40.5m | ETA=8.4m
+[full_ft] >>> VAL step 600: val_loss=0.5280 | val_ppl=1.70 (best=0.5106 @ step 436)
+[full_ft] Saved resumable checkpoint (latest_state.pt) in 83.8s
+[full_ft] step 625/872 (ep 1.43) | loss=0.3086 | lr=4.11e-06 | gnorm=5.42 | tok/s=1822 | peak_VRAM=9.78 GiB | elapsed=42.9m | ETA=8.1m
+[full_ft] step 650/872 (ep 1.49) | loss=0.2730 | lr=3.37e-06 | gnorm=4.74 | tok/s=1271 | peak_VRAM=9.78 GiB | elapsed=46.2m | ETA=8.2m
+[full_ft] step 675/872 (ep 1.55) | loss=0.3052 | lr=2.69e-06 | gnorm=5.77 | tok/s=1715 | peak_VRAM=9.78 GiB | elapsed=47.2m | ETA=7.6m
+[full_ft] step 700/872 (ep 1.61) | loss=0.3074 | lr=2.08e-06 | gnorm=5.44 | tok/s=1784 | peak_VRAM=9.78 GiB | elapsed=48.3m | ETA=6.9m
+[full_ft] >>> VAL step 700: val_loss=0.5173 | val_ppl=1.68 (best=0.5106 @ step 436)
+[full_ft] step 725/872 (ep 1.66) | loss=0.3106 | lr=1.54e-06 | gnorm=4.97 | tok/s=1523 | peak_VRAM=9.78 GiB | elapsed=49.9m | ETA=6.0m
+[full_ft] step 750/872 (ep 1.72) | loss=0.3219 | lr=1.07e-06 | gnorm=5.40 | tok/s=1683 | peak_VRAM=9.78 GiB | elapsed=50.7m | ETA=3.9m
+[full_ft] step 775/872 (ep 1.78) | loss=0.2853 | lr=6.83e-07 | gnorm=4.73 | tok/s=1810 | peak_VRAM=9.78 GiB | elapsed=51.5m | ETA=2.9m
+[full_ft] step 800/872 (ep 1.83) | loss=0.3714 | lr=3.81e-07 | gnorm=4.65 | tok/s=1691 | peak_VRAM=9.78 GiB | elapsed=52.2m | ETA=2.2m
+[full_ft] >>> VAL step 800: val_loss=0.5138 | val_ppl=1.67 (best=0.5106 @ step 436)
+[full_ft] Saved resumable checkpoint (latest_state.pt) in 134.2s
+[full_ft] step 825/872 (ep 1.89) | loss=0.3411 | lr=1.65e-07 | gnorm=5.28 | tok/s=1855 | peak_VRAM=9.78 GiB | elapsed=55.5m | ETA=1.5m
+[full_ft] step 850/872 (ep 1.95) | loss=0.3101 | lr=3.81e-08 | gnorm=5.68 | tok/s=1843 | peak_VRAM=9.78 GiB | elapsed=58.7m | ETA=0.8m
+[full_ft] step 872/872 (ep 2.00) | loss=0.2520 | lr=7.20e-11 | gnorm=7.91 | tok/s=977 | peak_VRAM=9.78 GiB | elapsed=59.5m | ETA=0.0m
+[full_ft] >>> VAL step 872: val_loss=0.5135 | val_ppl=1.67 (best=0.5106 @ step 436)
+[full_ft] Saved resumable checkpoint (latest_state.pt) in 169.7s
+
+[full_ft] TRAINING COMPLETED in 62.62 min!
+{
+  "method": "full_fine_tuning",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "total_params": 494032768,
+  "trainable_params": 494032768,
+  "trainable_pct": 100.0,
+  "train_examples": 6973,
+  "val_examples": 500,
+  "epochs": 2,
+  "total_steps": 872,
+  "tokens_seen": 2817698,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "effective_batch_size": 16,
+  "max_seq_len": 512,
+  "base_val_loss": 0.6820981435805146,
+  "base_val_ppl": 1.9780235588719257,
+  "best_val_loss": 0.510642995387083,
+  "best_val_ppl": 1.6663623138277326,
+  "best_step": 436,
+  "final_val_loss": 0.5135297294184166,
+  "final_val_ppl": 1.6711796084063875,
+  "train_wall_time_s": 3757.031540632248,
+  "avg_tokens_per_s": 749.9798629653843,
+  "peak_vram_gb": 9.779205322265625,
+  "saved_model_size_mb": 1212.8770551681519,
+  "best_model_dir": "/content/drive/MyDrive/math_reasoning_comparison/models/full_ft_best",
+  "gpu_name": "Tesla T4",
+  "seed": 42
+}

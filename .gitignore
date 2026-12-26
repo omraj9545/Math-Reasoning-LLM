@@ -1,0 +1,46 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter & Colab artifacts
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Runtime, temp, checkpoint & archived run files
+*.pid
+*.tmp
+*.bak
+math_reasoning_comparison/checkpoints/
+math_reasoning_comparison/archive/
+
+# Model weights & duplicated tokenizer JSONs (10.89 MiB each x 3)
+# Host trained weights/adapters on Hugging Face Hub (recommended) instead of Git.
+# Alternatively, for small adapters, track via Git LFS in .gitattributes
+# (note: full_ft_best/model.safetensors is 1.20 GiB, exceeding GitHub's 100 MiB limit).
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+math_reasoning_comparison/models/*/tokenizer.json
